@@ -36,6 +36,15 @@
 - [LinkedIn](https://www.linkedin.com/in/aravindedakkot/)
 - [Email](mailto:aravindedakkot@gmail.com)
 
+## 🛠️ Tools & Technologies
+
+- Git & GitHub
+- Linux
+- PostgreSQL & PostGIS
+- Docker
+- Celery
+- AWS S3
+- Selenium
 </td>
 <td width="50%" valign="top">
 
@@ -66,15 +75,7 @@
 - Data Preprocessing
 - Exploratory Data Analysis
 
-## 🛠️ Tools & Technologies
 
-- Git & GitHub
-- Linux
-- PostgreSQL & PostGIS
-- Docker
-- Celery
-- AWS S3
-- Selenium
 
 </td>
 </tr>
