@@ -6,9 +6,9 @@
 
 ---
 
-<table>
+<table border="0" width="100%" style="border: none; border-collapse: collapse;">
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border: none;">
 
 ## 🧠 AI & Machine Learning
 
@@ -41,7 +41,7 @@
 - AWS S3
 - Selenium
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" style="border: none;">
 
 ## 💻 Programming Languages
 
