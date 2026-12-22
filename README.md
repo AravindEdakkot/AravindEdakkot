@@ -31,11 +31,6 @@
 - Prompt Engineering
 - AI-powered Chatbots
 
-## 📫 Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/aravindedakkot/)
-- [Email](mailto:aravindedakkot@gmail.com)
-
 ## 🛠️ Tools & Technologies
 
 - Git & GitHub
@@ -74,6 +69,11 @@
 - NumPy
 - Data Preprocessing
 - Exploratory Data Analysis
+  
+## 📫 Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/aravindedakkot/)
+- [Email](mailto:aravindedakkot@gmail.com)
 
 
 
